@@ -1,0 +1,45 @@
+### 3-Layered Architecture API
+### Base URL: http://localhost:8080/api/layered
+
+@baseUrl = http://localhost:8080/api/layered
+
+### ============================================
+### CREATE - Add a new book
+### ============================================
+POST {{baseUrl}}/books
+Content-Type: application/json
+
+{
+  "title": "Effective Java",
+  "author": "Joshua Bloch",
+  "isbn": "978-0134685991",
+  "publishedYear": 2018
+}
+
+### ============================================
+### READ - Get all books
+### ============================================
+GET {{baseUrl}}/books
+
+### ============================================
+### READ - Get book by ID
+### ============================================
+GET {{baseUrl}}/books/1
+
+### ============================================
+### UPDATE - Update existing book
+### ============================================
+PUT {{baseUrl}}/books/1
+Content-Type: application/json
+
+{
+  "title": "Effective Java (3rd Edition)",
+  "author": "Joshua Bloch",
+  "isbn": "978-0134685991",
+  "publishedYear": 2018
+}
+
+### ============================================
+### DELETE - Remove a book
+### ============================================
+DELETE {{baseUrl}}/books/1
